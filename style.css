@@ -1,0 +1,26 @@
+body {
+  font-family: Arial;
+  background: #0f172a;
+  color: white;
+  text-align: center;
+}
+
+.products {
+  display: flex;
+  justify-content: center;
+  gap: 20px;
+}
+
+.product {
+  background: #020617;
+  padding: 20px;
+  border-radius: 10px;
+  width: 200px;
+}
+
+button {
+  padding: 8px 15px;
+  background: #38bdf8;
+  border: none;
+  cursor: pointer;
+}
